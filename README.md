@@ -17,7 +17,7 @@
 </div>
 
 <h2>About Me:</h2>
-I am a Full-Stack Web Developer dedicated to helping businesses and institutes solve digital challenges through responsive web development. <br> <br>
+I am a MERN-Stack Web Developer dedicated to helping businesses and institutes solve digital challenges through responsive web development. <br> <br>
 
 What I Do: <br>
 I build complete web solutions from initial concept to final deployment. My core focus is delivering clean code, blazing-fast performance, and a seamless user experience across all devices.<br>
