@@ -12,7 +12,7 @@
 
 <div align="center">
   
-  [![Role](https://img.shields.io/badge/Role-Full--Stack%20Web%20Developer-2563EB?style=for-the-badge&logo=devdotto&logoColor=white)](#)
+  [![Role](https://img.shields.io/badge/Role-MERN--Stack%20Web%20Developer-16A34A?style=for-the-badge&logo=devdotto&logoColor=white)](#)
 [![Focus](https://img.shields.io/badge/Focus-Web%20Development-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
 </div>
 
