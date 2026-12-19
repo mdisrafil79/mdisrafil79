@@ -17,12 +17,15 @@
 </div>
 
 <h2>About Me:</h2>
+WHO I AM<br>
 I am a MERN-Stack Web Developer dedicated to helping businesses and institutes solve digital challenges through responsive web development. <br> <br>
 
-What I Do: <br>
-I build complete web solutions from initial concept to final deployment. My core focus is delivering clean code, blazing-fast performance, and a seamless user experience across all devices.<br>
+WHAT I DO <br>
+• Frontend Development : Building responsive, interactive, and user-friendly interfaces with modern frontend technologies.<br>
+• Backend Development : Developing server-side applications, REST APIs, and database-driven solutions.<br>
+• Full-Stack Development : Creating complete web applications by connecting frontend, backend, and databases.<br>
 
-How I Can Help You:<br>
+HOW CAN I HELP YOU <br>
 • Developing business websites and high-converting landing pages <br>
 • Building custom web platforms for institutes and organizations <br>
 • Creating dynamic dashboards and web applications <br>
